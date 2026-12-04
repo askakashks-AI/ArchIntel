@@ -4,7 +4,7 @@
 
 An end-to-end BI portfolio project that integrates fragmented departmental data into an executive decision-support solution for a multidisciplinary architecture consultancy.
 
-[View the executive dashboard]([./ArchIntel_Executive_Dashboard.html](https://askakashks-ai.github.io/ArchIntel/ArchIntel_Executive_Dashboard.html)) · [Explore the analytical notebook](./ArchIntel_Edifice_BI_Pipeline.ipynb) · [Download the synthetic source data](./Architecture_BI_Synthetic_Source_Pack.zip)
+[View the executive dashboard][([./ArchIntel_Executive_Dashboard.html](https://askakashks-ai.github.io/ArchIntel/ArchIntel_Executive_Dashboard.html)](https://askakashks-ai.github.io/ArchIntel/ArchIntel_Executive_Dashboard.html)) · [Explore the analytical notebook](./ArchIntel_Edifice_BI_Pipeline.ipynb) · [Download the synthetic source data](./Architecture_BI_Synthetic_Source_Pack.zip)
 
 > **Data disclaimer:** ArchIntel is an independent proof of concept built entirely with synthetic data. It does not represent the actual financial, commercial or operational performance of Edifice Consultants or any other architectural consultancy.
 
